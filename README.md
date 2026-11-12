@@ -1,38 +1,38 @@
-# 🛡️ My Cyber Security Journey
+# 🛡️ Meine Cyber Security Journey
 
-Hi, I'm **Delia**. I'm studying Business Informatics with a specialization in Data Science (Bachelor's) and I'm making my way into cyber security.
-In my free time, I'm teaching myself the fundamentals of cyber security, and I document everything in this repo.
-This includes TryHackMe rooms, CTFs, my homelab and my own tools.
+Hallo, ich bin **Delia**, Ich studiere Wirtschaftsinformatik mit Vertiefung in Data Science (Bachelor) und wage meinen Weg in die Cyber Security.
+In meiner Freizeit, versuche ich mir selbst Grundkenntnisse der Cyber-Security anzueignen, welche ich in diesem Repo dokumentieren werde.
+Dies beinhaltet unter anderem: TryHackMe-Räume, CTFs, mein Homelab und eigene Tools.
 
-## 🎯 Goal
-Getting started in IT security (working student position / internship / junior role), e.g. in a SOC or in penetration testing.
+## 🎯 Ziel
+Einstieg in die IT-Security (Werkstudium / Praktikum / Junior-Stelle), z. B. im SOC oder Penetration Testing.
 
-## 📊 Current Status
-| Area | Status |
+## 📊 Aktueller Stand
+| Bereich | Status |
 |---|---|
-| TryHackMe | "Cyber Security 101" path in progress (1st room completed) |
-| Certifications | CompTIA Security+ planned |
-| Homelab | planned |
-| CTFs | planned |
+| TryHackMe | Pfad „Cyber Security 101“ in Arbeit (1. Raum abgeschlossen) |
+| Zertifikate | CompTIA Security+ geplant |
+| Homelab | geplant |
+| CTFs | geplant |
 
-👉 Details and progress: [roadmap.md](roadmap.md)
+👉 Details und Fortschritt: [roadmap.md](roadmap.md)
 
-## 📁 Structure
-| Folder | Content |
+## 📁 Aufbau
+| Ordner | Inhalt |
 |---|---|
-| [`learning-log/`](learning-log/) | Learning journal: what I did and when |
-| [`writeups/tryhackme/`](writeups/tryhackme/) | What I learned in TryHackMe rooms |
-| [`writeups/ctf/`](writeups/ctf/) | Solutions from CTF events |
-| [`homelab/`](homelab/) | Setup and documentation of my homelab |
-| [`scripts/`](scripts/) | My own small security tools |
-| [`knowledge/`](knowledge/) | My knowledge, summarized by topic |
-| [`templates/`](templates/) | Templates for new entries |
+| [`learning-log/`](learning-log/) | Lern-Tagebuch: wann ich was gemacht habe |
+| [`writeups/tryhackme/`](writeups/tryhackme/) | Was ich in TryHackMe-Räumen gelernt habe |
+| [`writeups/ctf/`](writeups/ctf/) | Lösungswege aus CTF-Events |
+| [`homelab/`](homelab/) | Aufbau und Doku meines Homelabs |
+| [`scripts/`](scripts/) | Eigene kleine Security-Tools |
+| [`wissen/`](wissen/) | Mein Wissen, nach Thema zusammengefasst |
+| [`templates/`](templates/) | Vorlagen für neue Einträge |
 
 ## ⭐ Highlights
-_My best write-ups and projects will go here._
+_Hier kommen später meine besten Write-ups und Projekte hin._
 
 ## 🔗 Links
-- TryHackMe: https://tryhackme.com/p/YOUR-USERNAME
-- LinkedIn: _coming soon_
+- TryHackMe: https://tryhackme.com/p/DEIN-USERNAME
+- LinkedIn: _folgt_
 
-> ⚠️ All content is for educational purposes only and refers to legal practice environments.
+> ⚠️ Alle Inhalte dienen ausschließlich Lernzwecken und beziehen sich auf legale Übungsumgebungen.

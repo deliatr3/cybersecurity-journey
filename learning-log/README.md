@@ -1,26 +1,26 @@
-# 📓 Learning Journal
+# 📓 Lern-Tagebuch
 
-Here I record **when** I did **what** and **where** I stored what I learned.
-The actual knowledge is organized by topic in [`knowledge/`](../knowledge/), solutions are in [`writeups/`](../writeups/).
+Hier halte ich fest, **wann** ich **was** gemacht habe und **wo** das Gelernte abgelegt ist.
+Das eigentliche Wissen steht nach Themen sortiert in [`wissen/`](../wissen/), Lösungswege in [`writeups/`](../writeups/).
 
-## 💭 Why Cyber Security?
-_Write 3–4 sentences here about why you want to get into cyber security._
+## 💭 Warum Cyber Security?
+_Schreib hier in 3–4 Sätzen, warum du in die Cyber Security willst._
 
-## 🗓️ Entries
-Newest entry always on top. Just add a new row directly below the table header.
+## 🗓️ Einträge
+Neuester Eintrag immer oben. Neue Zeile einfach direkt unter die Kopfzeile der Tabelle einfügen.
 
-| Date | What I did | Time | Stored in |
+| Datum | Was ich gemacht habe | Dauer | Abgelegt in |
 |---|---|---|---|
-| 2026-11-12 | Completed TryHackMe "Offensive Security Intro" (Cyber Security 101) | | [Write-up](../writeups/tryhackme/offensive-security-intro/) |
-| 2026-11-12 | Set up repo and roadmap, created TryHackMe account | 1 h | [roadmap.md](../roadmap.md) |
+| 2026-11-12 | TryHackMe „Offensive Security Intro“ abgeschlossen (Cyber Security 101) | | [Write-up](../writeups/tryhackme/offensive-security-intro/) |
+| 2026-11-12 | Repo und Roadmap angelegt, TryHackMe-Account erstellt | 1 h | [roadmap.md](../roadmap.md) |
 
 <!--
-Example row:
-| 2026-11-15 | Completed TryHackMe "Linux Fundamentals 1" | 1.5 h | [Linux](../knowledge/linux.md), [Write-up](../writeups/tryhackme/linux-fundamentals-1/) |
+Beispiel für eine Zeile:
+| 2026-11-15 | TryHackMe „Linux Fundamentals 1“ abgeschlossen | 1.5 h | [Linux](../wissen/linux.md), [Write-up](../writeups/tryhackme/linux-fundamentals-1/) |
 -->
 
-## 🔁 Reviews
-Every now and then (e.g. end of the month) a short review: What went well, what was hard, what's next?
+## 🔁 Rückblicke
+Ab und zu (z. B. Ende Monat) ein kurzer Rückblick: Was lief gut, was war schwer, was kommt als Nächstes?
 
 ### November 2026
 -

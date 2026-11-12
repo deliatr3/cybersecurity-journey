@@ -1,7 +1,7 @@
-# Never upload VPN configs or credentials!
+# VPN-Configs und Zugangsdaten nie hochladen!
 *.ovpn
 *.key
 .env
-# System files
+# Systemdateien
 .DS_Store
 __pycache__/

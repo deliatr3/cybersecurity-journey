@@ -1,7 +1,7 @@
-# 🐍 My Tools
+# 🐍 Eigene Tools
 
-| Tool | Description | Language |
+| Tool | Beschreibung | Sprache |
 |---|---|---|
-| [port_scanner.py](port_scanner.py) | Simple TCP port scanner | Python |
+| [port_scanner.py](port_scanner.py) | Einfacher TCP-Port-Scanner | Python |
 
-> Only use against your own systems or explicitly authorized targets (e.g. homelab, TryHackMe).
+> Nur gegen eigene Systeme oder ausdrücklich erlaubte Ziele (z. B. Homelab, TryHackMe) verwenden.

@@ -3,29 +3,29 @@
 | | |
 |---|---|
 | **Link** | https://tryhackme.com/room/offensivesecurityintro |
-| **Path / Module** | Cyber Security 101 → Start Your Cyber Security Journey |
-| **Difficulty** | Easy |
-| **Date** | 2026-11-12 |
-| **Topics** | Offensive security |
+| **Pfad / Modul** | Cyber Security 101 → Start Your Cyber Security Journey |
+| **Schwierigkeit** | Easy |
+| **Datum** | 2026-11-12 |
+| **Themen** | Offensive Security |
 
-## 🎯 What is it about?
-An introduction to offensive security: thinking like an attacker to find vulnerabilities before real attackers do. 
+## 🎯 Worum geht es?
+Einführung in die offensive Security: Man denkt wie eine Angreiferin, um Schwachstellen zu finden, bevor es echte Angreifer tun.
 
-## 🧠 What I learned
-_✏️ Draft, please adjust/extend in your own words:_
-- **Offensive vs. defensive security:** Offensive = attacking systems (with permission!) to find weaknesses. Defensive = detecting, preventing and responding to attacks.
-- **Careers:** Penetration tester, red teamer, security engineer.
+## 🧠 Was ich gelernt habe
+_✏️ Entwurf, bitte in eigenen Worten ergänzen/anpassen:_
+- **Offensive vs. defensive Security:** Offensiv = Systeme (mit Erlaubnis!) angreifen, um Lücken zu finden. Defensiv = Angriffe erkennen, verhindern und darauf reagieren.
+- **Berufe:** Penetration Tester, Red Teamer, Security Engineer.
 
-## 🛠️ Important commands / tools
-_✏️ Add the commands or tools you actually used in the room (if any)._
+## 🛠️ Wichtige Befehle / Tools
+_✏️ Trag hier die Befehle oder Tools ein, die du im Raum wirklich benutzt hast (falls es welche gab)._
 ```bash
-# command   # what it does
+# Befehl   # was er macht
 ```
 
-## 🔍 Approach
-_✏️ Describe in a few steps what you did in the room._
+## 🔍 Vorgehen
+_✏️ Beschreib in ein paar Schritten, was du im Raum gemacht hast._
 1.
 2.
 
-## 💡 What was difficult / what do I take away?
-_✏️ Your own thoughts here._
+## 💡 Was war schwierig / was nehme ich mit?
+_✏️ Deine eigenen Gedanken hier._

@@ -1,17 +1,17 @@
 # 🧩 TryHackMe
 
-Profile: https://tryhackme.com/p/YOUR-USERNAME
+Profil: https://tryhackme.com/p/DEIN-USERNAME
 
-One folder per room (e.g. `linux-fundamentals-1/`) containing a `README.md`.
-Template: [_template/README.md](_template/README.md)
+Pro Raum ein Ordner (z. B. `linux-fundamentals-1/`) mit einer `README.md`.
+Vorlage: [_vorlage/README.md](_vorlage/README.md)
 
-## Overview
+## Übersicht
 
-| Room | Path | Topic | Date | Notes |
+| Raum | Pfad | Thema | Datum | Notizen |
 |---|---|---|---|---|
 | Offensive Security Intro | Cyber Security 101 | Offensive Security | 2026-11-12 | [Write-up](./offensive-security-intro/) |
 
-## ✍️ Rules for my write-ups
-- **No flags/answers**: explain the approach and what I learned instead.
-- For walkthrough rooms: focus on **concepts** and my own summary.
-- Screenshots without personal data (black out the IP addresses of my own VPN connection).
+## ✍️ Regeln für meine Write-ups
+- **Keine Flags/Antworten posten**, sondern Lösungsweg und Gelerntes erklären.
+- Bei Walkthrough-Räumen: Fokus auf **Konzepte** und eigene Zusammenfassung.
+- Screenshots ohne persönliche Daten (IP-Adressen der eigenen VPN-Verbindung schwärzen).
