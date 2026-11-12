@@ -18,4 +18,4 @@ gobuster dir -u http://<target-ip> -w <wordlist.txt>
 | `-w` | wordlist |
 
 ## Learned in
-- [TryHackMe: Offensive Security Intro](../writeups/tryhackme/offensive-security-intro/)
+-

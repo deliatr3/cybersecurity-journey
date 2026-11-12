@@ -9,7 +9,7 @@ Template: [_template/README.md](_template/README.md)
 
 | Room | Path | Topic | Date | Notes |
 |---|---|---|---|---|
-| Offensive Security Intro | Cyber Security 101 | Offensive Security, Gobuster | 2026-11-12 | [Write-up](./offensive-security-intro/) |
+| Offensive Security Intro | Cyber Security 101 | Offensive Security | 2026-11-12 | [Write-up](./offensive-security-intro/) |
 
 ## ✍️ Rules for my write-ups
 - **No flags/answers**: explain the approach and what I learned instead.

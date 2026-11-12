@@ -11,7 +11,7 @@ Newest entry always on top. Just add a new row directly below the table header.
 
 | Date | What I did | Time | Stored in |
 |---|---|---|---|
-| 2026-11-12 | Completed TryHackMe "Offensive Security Intro" (Cyber Security 101) | | [Write-up](../writeups/tryhackme/offensive-security-intro/), [Tools: Gobuster](../knowledge/tools.md) |
+| 2026-11-12 | Completed TryHackMe "Offensive Security Intro" (Cyber Security 101) | | [Write-up](../writeups/tryhackme/offensive-security-intro/) |
 | 2026-11-12 | Set up repo and roadmap, created TryHackMe account | 1 h | [roadmap.md](../roadmap.md) |
 
 <!--
