@@ -29,13 +29,15 @@ Beispiel: dirb http://example.com
 ## 🛠️ Wichtige Befehle / Tools
 _✏️ Trag hier die Befehle oder Tools ein, die du im Raum wirklich benutzt hast (falls es welche gab)._
 ```bash
-# Befehl   # was er macht
+dirb http://zielseite -> sucht nach versteckten Seiten und Ordner einer Webseite 
 ```
 
 ## 🔍 Vorgehen
-_✏️ Beschreib in ein paar Schritten, was du im Raum gemacht hast._
-1.
-2.
+
+1. Think like a Hacker -> Ich musste erst zwischen zwei Personas entscheiden, welche Offensiv ist
+2. Starting the Lab -> auf einer FakeBank Seite musste ich die Kontonummer des Fake-Kontos angeben
+3. Find the hidden pages -> musste mit dem Befehl dirb nach versteckten Seiten suchen
+4. Attack the admin page -> Zugriff auf eine verstecke Seite verschaffen und einen Fake-Bankübertrag machen
 
 ## 💡 Was war schwierig / was nehme ich mit?
-_✏️ Deine eigenen Gedanken hier._
+Ich kannte den dirb Befehl nicht, und das ist sicherlich etwas was ich mitnehme aus meinem ersten Modul
