@@ -1,5 +1,9 @@
-# Linux-Spickzettel
+# 🐧 Linux
 
+## Kurz erklärt
+_In eigenen Worten: Was ist Linux und warum ist es in der Security so wichtig?_
+
+## Wichtige Befehle
 | Befehl | Bedeutung |
 |---|---|
 | `pwd` | aktuelles Verzeichnis anzeigen |
@@ -13,4 +17,8 @@
 | `sudo -l` | erlaubte sudo-Befehle anzeigen |
 | `ssh user@host` | per SSH verbinden |
 
-_Ergänze diese Liste, während du lernst._
+## Dateirechte
+_rwx, Besitzer/Gruppe/Andere, chmod-Zahlen …_
+
+## Gelernt in
+- _z. B. TryHackMe „Linux Fundamentals 1–3“_

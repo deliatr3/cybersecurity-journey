@@ -1,4 +1,25 @@
 # 📓 Lern-Tagebuch
 
-Ein kurzer Eintrag pro Woche. Dateiname: `JJJJ-KW.md`, z. B. `2026-KW46.md`.
-Vorlage: [../templates/learning-log-eintrag.md](../templates/learning-log-eintrag.md)
+Hier halte ich fest, **wann** ich **was** gemacht habe und **wo** das Gelernte abgelegt ist.
+Das eigentliche Wissen steht nach Themen sortiert in [`wissen/`](../wissen/), Lösungswege in [`writeups/`](../writeups/).
+
+## 💭 Warum Cyber Security?
+_Schreib hier in 3–4 Sätzen, warum du in die Cyber Security willst._
+
+## 🗓️ Einträge
+Neuester Eintrag immer oben. Neue Zeile einfach direkt unter die Kopfzeile der Tabelle einfügen.
+
+| Datum | Was ich gemacht habe | Dauer | Abgelegt in |
+|---|---|---|---|
+| 2026-11-12 | Repo und Roadmap angelegt, TryHackMe-Account erstellt | 1 h | [roadmap.md](../roadmap.md) |
+
+<!--
+Beispiel für eine Zeile:
+| 2026-11-15 | TryHackMe „Linux Fundamentals 1“ abgeschlossen | 1.5 h | [Linux](../wissen/linux.md), [Write-up](../writeups/tryhackme/linux-fundamentals-1/) |
+-->
+
+## 🔁 Rückblicke
+Ab und zu (z. B. Ende Monat) ein kurzer Rückblick: Was lief gut, was war schwer, was kommt als Nächstes?
+
+### November 2026
+-

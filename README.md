@@ -19,12 +19,12 @@ Einstieg in die IT-Security (Werkstudium / Praktikum / Junior-Stelle), z. B. im 
 ## 📁 Aufbau
 | Ordner | Inhalt |
 |---|---|
-| [`learning-log/`](learning-log/) | Wöchentliches Lern-Tagebuch |
+| [`learning-log/`](learning-log/) | Lern-Tagebuch: wann ich was gemacht habe |
 | [`writeups/tryhackme/`](writeups/tryhackme/) | Was ich in TryHackMe-Räumen gelernt habe |
 | [`writeups/ctf/`](writeups/ctf/) | Lösungswege aus CTF-Events |
 | [`homelab/`](homelab/) | Aufbau und Doku meines Homelabs |
 | [`scripts/`](scripts/) | Eigene kleine Security-Tools |
-| [`notes/`](notes/) | Spickzettel (Linux, Netzwerke, Tools) |
+| [`wissen/`](wissen/) | Mein Wissen, nach Thema zusammengefasst |
 | [`templates/`](templates/) | Vorlagen für neue Einträge |
 
 ## ⭐ Highlights
