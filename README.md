@@ -1,7 +1,8 @@
 # 🛡️ Meine Cyber Security Journey
 
-Hi, ich bin **Delia**, Bachelor-Studentin auf dem Weg in die Cyber Security.
-In diesem Repo dokumentiere ich, was ich mir selbst beibringe: TryHackMe-Räume, CTFs, mein Homelab und eigene Tools.
+Hallo, ich bin **Delia**, Ich studiere Wirtschaftsinformatik mit Vertiefung in Data Science (Bachelor) und wage meinen Weg in die Cyber Security.
+In meiner Freizeit, versuche ich mir selbst Grundkenntnisse der Cyber-Security anzueignen, welche ich in diesem Repo dokumentieren werde.
+Dies beinhaltet unter anderem: TryHackMe-Räume, CTFs, mein Homelab und eigene Tools.
 
 ## 🎯 Ziel
 Einstieg in die IT-Security (Werkstudium / Praktikum / Junior-Stelle), z. B. im SOC oder Penetration Testing.
