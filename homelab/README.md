@@ -1,22 +1,22 @@
 # 🖥️ Homelab
 
-## Ziel
-Eine sichere, isolierte Übungsumgebung zum Angreifen und Verteidigen.
+## Goal
+A safe, isolated practice environment for attacking and defending.
 
-## Geplanter Aufbau
-| VM | Zweck |
+## Planned setup
+| VM | Purpose |
 |---|---|
-| Kali Linux | Angreifer-Maschine |
-| Metasploitable 2 / DVWA | Verwundbares Ziel |
-| (später) pfSense | Firewall / Netzwerksegmentierung |
-| (später) Wazuh / Splunk Free | SIEM, Logs auswerten |
+| Kali Linux | Attacker machine |
+| Metasploitable 2 / DVWA | Vulnerable target |
+| (later) pfSense | Firewall / network segmentation |
+| (later) Wazuh / Splunk Free | SIEM, log analysis |
 
-## Netzwerk
-Alle VMs in einem **Host-only / internen Netzwerk**, damit verwundbare Maschinen nicht am Internet hängen.
+## Network
+All VMs in a **host-only / internal network**, so vulnerable machines are not connected to the internet.
 
-_Netzwerkdiagramm folgt (z. B. mit draw.io), Screenshots in [`screenshots/`](screenshots/)._
+_Network diagram coming soon (e.g. with draw.io), screenshots in [`screenshots/`](screenshots/)._
 
-## Setup-Log
-- [ ] VirtualBox installiert
-- [ ] Kali eingerichtet
-- [ ] Zielsystem eingerichtet
+## Setup log
+- [ ] VirtualBox installed
+- [ ] Kali set up
+- [ ] Target system set up

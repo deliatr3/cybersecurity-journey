@@ -1,6 +1,6 @@
 # 🚩 CTF Write-ups
 
-Pro Event ein Ordner (z. B. `picoctf-2027/`), darin pro Challenge eine Datei.
-Vorlage: [../../templates/ctf-writeup.md](../../templates/ctf-writeup.md)
+One folder per event (e.g. `picoctf-2027/`), with one file per challenge.
+Template: [../../templates/ctf-writeup.md](../../templates/ctf-writeup.md)
 
-> Write-ups erst nach Ende des Events veröffentlichen. HackTheBox: nur zu „retired“ Maschinen.
+> Only publish write-ups after the event has ended. HackTheBox: only for "retired" machines.

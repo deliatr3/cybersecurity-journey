@@ -1,30 +1,30 @@
-# 🗺️ Roadmap (ca. 6 Monate, 5–8 h/Woche)
+# 🗺️ Roadmap (approx. 6 months, 5–8 h/week)
 
-## Start (Woche 1)
-- [x] TryHackMe-Account anlegen
-- [x] Dieses Repo anlegen und ersten Log-Eintrag schreiben
-- [ ] LinkedIn-Profil anpassen
+## Start (week 1)
+- [x] Create a TryHackMe account
+- [x] Create this repo and write the first log entry
+- [ ] Update my LinkedIn profile
 
-## Monat 1–2: Grundlagen
-- [ ] _(optional)_ TryHackMe: Pfad „Pre Security“, falls Grundlagen fehlen
-- [x] TryHackMe: „Cyber Security 101“ starten
-- [ ] TryHackMe: „Cyber Security 101“ abschließen
-- [ ] OverTheWire „Bandit“ Level 0–15
-- [ ] Spickzettel: Linux, Netzwerke (OSI, TCP/IP, Ports)
+## Months 1–2: Fundamentals
+- [ ] _(optional)_ TryHackMe: "Pre Security" path, if fundamentals are missing
+- [x] TryHackMe: start "Cyber Security 101"
+- [ ] TryHackMe: complete "Cyber Security 101"
+- [ ] OverTheWire "Bandit" levels 0–15
+- [ ] Cheat sheets: Linux, networking (OSI, TCP/IP, ports)
 
-## Monat 2–3: Homelab & Skripte
-- [ ] VirtualBox + Kali Linux installieren
-- [ ] Verwundbare VM (Metasploitable / DVWA) einrichten
-- [ ] Homelab mit Netzwerkdiagramm dokumentieren
-- [ ] Erstes Python-Tool: einfacher Port-Scanner
+## Months 2–3: Homelab & Scripts
+- [ ] Install VirtualBox + Kali Linux
+- [ ] Set up a vulnerable VM (Metasploitable / DVWA)
+- [ ] Document the homelab with a network diagram
+- [ ] First Python tool: simple port scanner
 
-## Monat 3–5: Zertifikat & Spezialisierung
-- [ ] CompTIA Security+ lernen (Professor Messer)
-- [ ] CompTIA Security+ bestanden
-- [ ] Richtung wählen: SOC Level 1 oder Jr Penetration Tester
-- [ ] Erstes CTF (z. B. picoCTF) + Write-up
+## Months 3–5: Certification & Specialization
+- [ ] Study for CompTIA Security+ (Professor Messer)
+- [ ] Pass CompTIA Security+
+- [ ] Choose a direction: SOC Level 1 or Jr Penetration Tester
+- [ ] First CTF (e.g. picoCTF) + write-up
 
-## Monat 5–6: Sichtbar werden
-- [ ] 3–5 Write-ups als Highlights im README verlinken
-- [ ] Bewerbungen für Werkstudium / Praktikum
-- [ ] Ein Meetup besuchen (OWASP, BSides)
+## Months 5–6: Getting Visible
+- [ ] Link 3–5 write-ups as highlights in the README
+- [ ] Apply for working student positions / internships
+- [ ] Attend a meetup (OWASP, BSides)

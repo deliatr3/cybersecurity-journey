@@ -1,18 +1,18 @@
-# Challenge-Name (Event, Kategorie)
+# Challenge name (event, category)
 
 | | |
 |---|---|
 | **Event** | |
-| **Kategorie** | Web / Crypto / Forensics / Pwn / Misc |
-| **Punkte** | |
-| **Datum** | |
+| **Category** | Web / Crypto / Forensics / Pwn / Misc |
+| **Points** | |
+| **Date** | |
 
-## Aufgabe
-Kurze Beschreibung.
+## Challenge
+Short description.
 
-## Lösungsweg
+## Solution
 1.
 2.
 
-## Gelernt
+## What I learned
 -

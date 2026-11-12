@@ -3,34 +3,34 @@
 | | |
 |---|---|
 | **Link** | https://tryhackme.com/room/offensivesecurityintro |
-| **Pfad / Modul** | Cyber Security 101 → Start Your Cyber Security Journey |
-| **Schwierigkeit** | Easy |
-| **Datum** | 2026-11-12 |
-| **Themen** | Offensive Security, Web-Enumeration, Gobuster |
+| **Path / Module** | Cyber Security 101 → Start Your Cyber Security Journey |
+| **Difficulty** | Easy |
+| **Date** | 2026-11-12 |
+| **Topics** | Offensive security, web enumeration, Gobuster |
 
-## 🎯 Worum geht es?
-Einführung in die offensive Security: Man denkt wie eine Angreiferin, um Schwachstellen zu finden, bevor es echte Angreifer tun. Im Raum wird eine absichtlich unsichere Übungs-Webseite (eine Fake-Bank) untersucht und eine versteckte Seite gefunden.
+## 🎯 What is it about?
+An introduction to offensive security: thinking like an attacker to find vulnerabilities before real attackers do. The room has you examine a deliberately insecure practice website (a fake bank) and find a hidden page.
 
-## 🧠 Was ich gelernt habe
-_✏️ Entwurf, bitte in eigenen Worten ergänzen/anpassen:_
-- **Offensive vs. defensive Security:** Offensiv = Systeme (mit Erlaubnis!) angreifen, um Lücken zu finden. Defensiv = Angriffe erkennen, verhindern und darauf reagieren.
-- **Versteckte Seiten finden (Directory Enumeration):** Webseiten haben oft Seiten, die nirgends verlinkt sind. Mit einer Wortliste kann man automatisch ausprobieren, welche Pfade existieren.
-- **Warum das gefährlich ist:** Eine „versteckte“ Seite ist nicht geschützt. Wenn sie keine Anmeldung verlangt, kann jeder sie benutzen.
-- **Berufe:** Penetration Tester, Red Teamer, Security Engineer.
+## 🧠 What I learned
+_✏️ Draft, please adjust/extend in your own words:_
+- **Offensive vs. defensive security:** Offensive = attacking systems (with permission!) to find weaknesses. Defensive = detecting, preventing and responding to attacks.
+- **Finding hidden pages (directory enumeration):** Websites often have pages that aren't linked anywhere. With a wordlist, you can automatically test which paths exist.
+- **Why this is dangerous:** A "hidden" page is not a protected page. If it doesn't require a login, anyone can use it.
+- **Careers:** Penetration tester, red teamer, security engineer.
 
-## 🛠️ Wichtige Befehle / Tools
+## 🛠️ Important commands / tools
 ```bash
-# Gobuster: probiert Pfade aus einer Wortliste auf einer Webseite aus
-gobuster dir -u http://<ziel-ip> -w <wortliste.txt>
-#   dir  = Verzeichnis-/Seitensuche
-#   -u   = Ziel-URL
-#   -w   = Wortliste mit möglichen Seitennamen
+# Gobuster: tries paths from a wordlist against a website
+gobuster dir -u http://<target-ip> -w <wordlist.txt>
+#   dir  = directory/page search
+#   -u   = target URL
+#   -w   = wordlist with possible page names
 ```
 
-## 🔍 Vorgehen
-1. Übungs-Webseite im Browser der TryHackMe-Maschine geöffnet.
-2. Mit Gobuster nach versteckten Seiten gesucht.
-3. Eine versteckte Admin-Seite gefunden und die Schwachstelle ausgenutzt.
+## 🔍 Approach
+1. Opened the practice website in the browser of the TryHackMe machine.
+2. Used Gobuster to search for hidden pages.
+3. Found a hidden admin page and exploited the vulnerability.
 
-## 💡 Was war schwierig / was nehme ich mit?
-_✏️ Deine eigenen Gedanken hier._
+## 💡 What was difficult / what do I take away?
+_✏️ Your own thoughts here._
