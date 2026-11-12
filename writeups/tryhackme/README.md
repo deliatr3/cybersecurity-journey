@@ -9,7 +9,7 @@ Vorlage: [_vorlage/README.md](_vorlage/README.md)
 
 | Raum | Pfad | Thema | Datum | Notizen |
 |---|---|---|---|---|
-| _Beispiel: Linux Fundamentals 1_ | Pre Security | Linux | 2026-11 | [Link](./linux-fundamentals-1/) |
+| Offensive Security Intro | Cyber Security 101 | Offensive Security, Gobuster | 2026-11-12 | [Write-up](./offensive-security-intro/) |
 
 ## ✍️ Regeln für meine Write-ups
 - **Keine Flags/Antworten posten**, sondern Lösungsweg und Gelerntes erklären.

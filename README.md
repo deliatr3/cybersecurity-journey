@@ -10,7 +10,7 @@ Einstieg in die IT-Security (Werkstudium / Praktikum / Junior-Stelle), z. B. im 
 ## 📊 Aktueller Stand
 | Bereich | Status |
 |---|---|
-| TryHackMe | Pfad „Pre Security“ in Arbeit |
+| TryHackMe | Pfad „Cyber Security 101“ in Arbeit (1. Raum abgeschlossen) |
 | Zertifikate | CompTIA Security+ geplant |
 | Homelab | geplant |
 | CTFs | geplant |

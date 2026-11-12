@@ -1,13 +1,14 @@
 # 🗺️ Roadmap (ca. 6 Monate, 5–8 h/Woche)
 
 ## Start (Woche 1)
-- [ ] TryHackMe-Account anlegen
-- [ ] Dieses Repo anlegen und ersten Log-Eintrag schreiben
+- [x] TryHackMe-Account anlegen
+- [x] Dieses Repo anlegen und ersten Log-Eintrag schreiben
 - [ ] LinkedIn-Profil anpassen
 
 ## Monat 1–2: Grundlagen
-- [ ] TryHackMe: Pfad „Pre Security“ abschließen
-- [ ] TryHackMe: „Cyber Security 101“ starten
+- [ ] _(optional)_ TryHackMe: Pfad „Pre Security“, falls Grundlagen fehlen
+- [x] TryHackMe: „Cyber Security 101“ starten
+- [ ] TryHackMe: „Cyber Security 101“ abschließen
 - [ ] OverTheWire „Bandit“ Level 0–15
 - [ ] Spickzettel: Linux, Netzwerke (OSI, TCP/IP, Ports)
 
