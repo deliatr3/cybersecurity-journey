@@ -9,6 +9,7 @@ Vorlage: [_vorlage/README.md](_vorlage/README.md)
 
 | Raum | Pfad | Thema | Datum | Notizen |
 |---|---|---|---|---|
+| Defensive Security Intro | Cyber Security 101 | Defensive Security, SOC | 2026-11-12 | [Write-up](./defensive-security-intro/) |
 | Offensive Security Intro | Cyber Security 101 | Offensive Security | 2026-11-12 | [Write-up](./offensive-security-intro/) |
 
 ## ✍️ Regeln für meine Write-ups
