@@ -12,7 +12,6 @@
 Einführung in die offensive Security: Man denkt wie eine Angreiferin, um Schwachstellen zu finden, bevor es echte Angreifer tun.
 
 ## 🧠 Was ich gelernt habe
-_✏️ Entwurf, bitte in eigenen Worten ergänzen/anpassen:_
 - **Offensive vs. defensive Security:** Offensiv = Systeme (mit Erlaubnis!) angreifen, um Lücken zu finden. Defensiv = Angriffe erkennen, verhindern und darauf reagieren.
 
 Eine häufige Sache, nach der Hacker auf einer Website suchen, sind Seiten, die nicht verlinkt sind. Hacker interessieren sich für diese versteckten Seiten, da sie oft zu sensiblen Seiten oder Informationen führen können, die die Organisation uns eigentlich nicht zeigen wollte.
@@ -27,13 +26,11 @@ Beispiel: dirb http://example.com
 
 
 ## 🛠️ Wichtige Befehle / Tools
-_✏️ Trag hier die Befehle oder Tools ein, die du im Raum wirklich benutzt hast (falls es welche gab)._
 ```bash
 dirb http://zielseite -> sucht nach versteckten Seiten und Ordner einer Webseite 
 ```
 
 ## 🔍 Vorgehen
-
 1. Think like a Hacker -> Ich musste erst zwischen zwei Personas entscheiden, welche Offensiv ist
 2. Starting the Lab -> auf einer FakeBank Seite musste ich die Kontonummer des Fake-Kontos angeben
 3. Find the hidden pages -> musste mit dem Befehl dirb nach versteckten Seiten suchen
