@@ -2,10 +2,10 @@
 
 | | |
 |---|---|
-| **Link** | _✏️ Link zum Raum einfügen_ |
-| **Pfad / Modul** | Pre Security → _✏️ Modul_ |
-| **Schwierigkeit** | _✏️ Easy / Medium / Hard_ |
-| **Datum** | 2026-11-13 |
+| **Link** | [https://tryhackme.com/room/searchskills] |
+| **Pfad / Modul** | Pre Security  |
+| **Schwierigkeit** | Easy |
+| **Datum** | 13.11.2026 |
 | **Themen** | Recherche, Shodan, VirusTotal, CVE, Dokumentation, GitHub |
 
 ## 🎯 Worum geht es?
@@ -22,7 +22,10 @@ Wie man in der Cyber Security gezielt recherchiert: Welche Suchmaschinen und Dat
 | Suchanfrage | Was sie findet |
 |---|---|
 | `apache 2.4.1` | Server mit Apache-Version 2.4.1 |
-| _✏️ weitere Query_ | |
+| `country` | Restrict results to a specific country code |
+| `port` | Filter by a specific port number or a range |
+| `org` | Scope resuts in a named organisation or ASN Identifier |
+| `hostname` | Match against a specific hostname or domain |
 
 ### 🦠 VirusTotal: Dateien und Links prüfen
 - Sammelt die Ergebnisse von **über 70 Antivirus-Programmen und Website-Scannern** an einem Ort.
@@ -53,7 +56,13 @@ man <befehl>    # z. B. man ls
 - ⚠️ **Vorsicht:** Nicht jeder PoC ist zuverlässig. Manche sind unvollständig, absichtlich fehlerhaft oder sogar **selbst Schadsoftware**. Immer zuerst prüfen, was man ausführt!
 
 ## 🔍 Praxisteil
-_✏️ Beschreib kurz, was du im praktischen Teil mit dem GitHub-Repository gemacht hast (ohne Flags)._
+1. Shodan (TryScanMe): hier musste ich apache in Shodan suchen und dann anschliessend die Domain eingeben, die mit einer bestimmten IP Adresse assoziiert ist.
+2. VirusTotal (TryDetectMe): hier musste ich auf TryDetectMe nach einem bestimmten .exe File suchen und anschliessend angeben, wie viele Security Vendors diese Datei bereits als gefährlich reported haben
+3. Vulneravulity Databases (CVE): Ich musste in der Datenbank nach einer Schwachstelle suchen und dann den CVSS score zu dieser Schwachstelle suchen
+4. Technical Documentation (MAN): Hier musste ich im MANual nach nc (netcat) suchen und anschliessend einen command suchen, der mir erlaubt, eine Verbundung zu einem Host über einen Port herzustellen
+5. Bei GitHub musste ich eine fiktive CVE suchen und dann das README lesen des Repos
 
 ## 💡 Was war schwierig / was nehme ich mit?
-_✏️ Deine eigenen Gedanken hier, z. B. welches Tool du am spannendsten fandest._
+VirusTotal, CVE und Github kannte ich bereits. Fun fact: Meine Bachelor Thesis hat mit CVE's zu tun.
+Shodan und Manpages kannte ich noch nicht.
+Schwierig war es nicht wirklich
