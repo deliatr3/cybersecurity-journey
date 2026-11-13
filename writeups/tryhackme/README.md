@@ -9,10 +9,10 @@ Vorlage: [_vorlage/README.md](_vorlage/README.md)
 
 | Nr. | Raum | Pfad | Thema | Datum | Notizen |
 |---|---|---|---|---|---|
-| 01 | Offensive Security Intro | Pre Security | Offensive Security | 2026-11-12 | [Write-up](./01_offensive-security-intro/) |
-| 02 | Defensive Security Intro | Pre Security | Defensive Security, SOC | 2026-11-12 | [Write-up](./02_defensive-security-intro/) |
-| 03 | Careers in Cyber | Pre Security | Berufe | _offen_ | [Write-up](./03_careers-in-cyber/) |
-| 04 | Search Skills | Pre Security | Recherche, OSINT | _offen_ | [Write-up](./04_search-skills/) |
+| 01 | Offensive Security Intro | Pre Security | Offensive Security | 12.11.2026 | [Write-up](./01_offensive-security-intro/) |
+| 02 | Defensive Security Intro | Pre Security | Defensive Security, SOC | 12.11.2026 | [Write-up](./02_defensive-security-intro/) |
+| 03 | Careers in Cyber | Pre Security | Berufe | 12.11.2026 | [Write-up](./03_careers-in-cyber/) |
+| 04 | Search Skills | Pre Security | Recherche, OSINT | 13.11.2026 | [Write-up](./04_search-skills/) |
 
 ## ✍️ Regeln für meine Write-ups
 - **Keine Flags/Antworten posten**, sondern Lösungsweg und Gelerntes erklären.
