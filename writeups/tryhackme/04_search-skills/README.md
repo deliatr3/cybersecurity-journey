@@ -4,7 +4,7 @@
 |---|---|
 | **Link** | _✏️ Link zum Raum einfügen_ |
 | **Pfad / Modul** | Pre Security → _✏️ Modul_ |
-| **Schwierigkeit** | Easy |
+| **Schwierigkeit** | _✏️ Easy / Medium / Hard_ |
 | **Datum** | 2026-11-13 |
 | **Themen** | Recherche, Shodan, VirusTotal, CVE, Dokumentation, GitHub |
 
