@@ -6,9 +6,9 @@
 - [ ] LinkedIn-Profil anpassen
 
 ## Monat 1–2: Grundlagen
-- [ ] _(optional)_ TryHackMe: Pfad „Pre Security“, falls Grundlagen fehlen
-- [x] TryHackMe: „Cyber Security 101“ starten
-- [ ] TryHackMe: „Cyber Security 101“ abschließen
+- [x] TryHackMe: Pfad „Pre Security“ starten
+- [ ] TryHackMe: Pfad „Pre Security“ abschließen
+- [ ] TryHackMe: „Cyber Security 101“ starten
 - [ ] OverTheWire „Bandit“ Level 0–15
 - [ ] Spickzettel: Linux, Netzwerke (OSI, TCP/IP, Ports)
 

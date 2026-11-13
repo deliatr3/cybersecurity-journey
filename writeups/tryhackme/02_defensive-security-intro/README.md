@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **Link** | [_✏️ Link zum Raum einfügen_](https://tryhackme.com/room/defensivesecurityintro) |
-| **Pfad / Modul** | Cyber Security 101 → Start Your Cyber Security Journey |
+| **Pfad / Modul** | Pre Security → Start Your Cyber Security Journey |
 | **Schwierigkeit** | Easy |
 | **Datum** | 12.11.2026 |
 | **Themen** | Defensive Security, SOC, Threat Intelligence, Brute-Force |
