@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Link** | [_✏️ Link zum Raum einfügen_](https://tryhackme.com/room/defensivesecurityintro) |
+| **Link** | [https://tryhackme.com/room/defensivesecurityintro] |
 | **Pfad / Modul** | Pre Security → Start Your Cyber Security Journey |
 | **Schwierigkeit** | Easy |
 | **Datum** | 12.11.2026 |
