@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Link** | [_✏️ Link zum Raum einfügen_ ](https://tryhackme.com/room/careersincyber)|
+| **Link** | [https://tryhackme.com/room/careersincyber] |
 | **Pfad / Modul** | Pre Security → Start Your Cyber Security Journey |
 | **Schwierigkeit** | Easy / Medium / Hard |
 | **Datum** | 12.11.2026 |
