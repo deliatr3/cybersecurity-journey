@@ -2,28 +2,23 @@
 
 | | |
 |---|---|
-| **Link** | _✏️ Link zum Raum einfügen_ |
+| **Link** | [_✏️ Link zum Raum einfügen_ ](https://tryhackme.com/room/careersincyber)|
 | **Pfad / Modul** | Pre Security → Start Your Cyber Security Journey |
 | **Schwierigkeit** | Easy / Medium / Hard |
-| **Datum** | _✏️ JJJJ-MM-TT_ |
+| **Datum** | 12.11.2026 |
 | **Themen** | Berufe in der Cyber Security |
 
 ## 🎯 Worum geht es?
-Kurz in 2–3 Sätzen.
+Die Vorteile und meinen Platz in der Cyber Security kennenzulernen 
 
 ## 🧠 Was ich gelernt habe
-- Konzept 1, in eigenen Worten erklärt
-- Konzept 2
+Anhand eines Einschätzungstests bin ich eine Pen-Testerin :) 
 
 ## 🛠️ Wichtige Befehle / Tools
-```bash
-# Befehl   # was er macht
-```
+
 
 ## 🔍 Vorgehen (bei Challenge-Räumen)
-1. Aufklärung (z. B. Nmap-Scan)
-2. ...
-3. ...
+
 
 ## 💡 Was war schwierig / was nehme ich mit?
--
+
