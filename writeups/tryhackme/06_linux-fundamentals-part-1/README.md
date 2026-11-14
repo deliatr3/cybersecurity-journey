@@ -2,10 +2,10 @@
 
 | | |
 |---|---|
-| **Link** | _✏️ Link zum Raum einfügen_ |
-| **Pfad / Modul** | Pre Security → _✏️ Modul_ |
-| **Schwierigkeit** | _✏️ Easy / Medium / Hard_ |
-| **Datum** | 14.11.2026 |
+| **Link** | https://tryhackme.com/room/linuxfundamentalspart1 |
+| **Pfad / Modul** | Pre Security → Linux Fundamentals Part 1 |
+| **Schwierigkeit** | Easy |
+| **Datum** | 13.11.2026 |
 | **Themen** | Linux, Terminal, Navigation, Suchen, Operatoren |
 
 ## 🎯 Worum geht es?
@@ -65,7 +65,11 @@ cat welcome           # prüft, ob es funktioniert hat
 ```
 
 ## 🔍 Vorgehen (Praxisteil)
-_✏️ Beschreib kurz, wie du im Praxisteil vorgegangen bist, z. B. wie du in der Log-Datei `access.log` mit `grep` gesucht hast (ohne den Flag zu verraten)._
+1. Introduction: in diesem Arbeitsschritt habe ich eine Intro zu Linux bekommen, musste noch nichts aktiv selbst machen
+2. Talking to Linux: Hier habe ich die `whoami` command im System eingegeben und dann den Command `echo` benutzt, um TryHackMe auszugeben
+3. Finding Your Way Around: Mit `ls` konnte ich einsehen, was in meinem home folder vorhanden ist. `cd` habe ich benutzt um die folders zu wechseln und dann konnte ich mit `ls` wieder schauen was in den jeweiligen Ordner war. Mit `cat` habe ich den Content der Files ausgeben
+4. Let the Machine Do the Searching: mit `cd` wieder zurück zum home folder. mit `grep` und  " " habe ich den Inhalt von einem Logfile ausgegeben 
+5. Shell Operators (Combining Commands):  Hier habe ich alle commands kombiniert 
 
 ## 💡 Was war schwierig / was nehme ich mit?
-_✏️ Deine eigenen Gedanken hier._
+Ich habe bis jetzt Linux nur kurz im Studium mal angeschnitten, also ich nehme sicher alles mit was ich hier gelernt habe. Vor allem die Commands, die oftmals vergessen gehen, wenn man sie nicht regelmässig braucht.
