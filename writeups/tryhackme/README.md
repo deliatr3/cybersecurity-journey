@@ -2,7 +2,7 @@
 
 Profil: https://tryhackme.com/p/DEIN-USERNAME
 
-Pro Raum ein Ordner, **nummeriert in der Reihenfolge, in der ich die Räume mache** (z. B. `05_linux-fundamentals-1/`), mit einer `README.md`.
+Pro Raum ein Ordner, **nummeriert in der Reihenfolge, in der ich die Räume mache** (z. B. `07_raumname/`), mit einer `README.md`.
 Vorlage: [_vorlage/README.md](_vorlage/README.md)
 
 ## Übersicht
@@ -13,6 +13,8 @@ Vorlage: [_vorlage/README.md](_vorlage/README.md)
 | 02 | Defensive Security Intro | Pre Security | Defensive Security, SOC | 12.11.2026 | [Write-up](./02_defensive-security-intro/) |
 | 03 | Careers in Cyber | Pre Security | Berufe | 12.11.2026 | [Write-up](./03_careers-in-cyber/) |
 | 04 | Search Skills | Pre Security | Recherche, OSINT | 13.11.2026 | [Write-up](./04_search-skills/) |
+| 05 | Mystery Chest | Pre Security | _✏️_ | _offen_ | [Write-up](./05_mystery-chest/) |
+| 06 | Linux Fundamentals Part 1 | Pre Security | Linux | _offen_ | [Write-up](./06_linux-fundamentals-part-1/) |
 
 ## ✍️ Regeln für meine Write-ups
 - **Keine Flags/Antworten posten**, sondern Lösungsweg und Gelerntes erklären.
