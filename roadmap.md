@@ -3,7 +3,6 @@
 ## Start (Woche 1)
 - [x] TryHackMe-Account anlegen
 - [x] Dieses Repo anlegen und ersten Log-Eintrag schreiben
-- [ ] LinkedIn-Profil anpassen
 
 ## Monat 1–2: Grundlagen
 - [x] TryHackMe: Pfad „Pre Security“ starten

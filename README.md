@@ -33,6 +33,5 @@ _Hier kommen später meine besten Write-ups und Projekte hin._
 
 ## 🔗 Links
 - TryHackMe: https://tryhackme.com/p/DEIN-USERNAME
-- LinkedIn: _folgt_
 
 > ⚠️ Alle Inhalte dienen ausschließlich Lernzwecken und beziehen sich auf legale Übungsumgebungen.
