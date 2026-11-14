@@ -2,28 +2,24 @@
 
 | | |
 |---|---|
-| **Link** | _✏️ Link zum Raum einfügen_ |
-| **Pfad / Modul** | Pre Security → _✏️ Modul_ |
+| **Link** |  |
+| **Pfad / Modul** |  |
 | **Schwierigkeit** | Easy / Medium / Hard |
-| **Datum** | _✏️ TT.MM.JJJJ_ |
-| **Themen** | _✏️ Themen_ |
+| **Datum** | 13.11.2026 |
+| **Themen** | Hardware |
 
 ## 🎯 Worum geht es?
-Kurz in 2–3 Sätzen.
+Es ging darum, dass ein Angreifer die Hardware eines PC's auseinandergebaut hat und um uns zu verwirren, hat er einige Teile hinzugefügt, die nicht effektiv zum PC gehören. Meine Aufgabe war es, den PC wieder korrekt zusammenzubauen und den Case File an den Cyber Security Analyst zurückzugeben
 
 ## 🧠 Was ich gelernt habe
-- Konzept 1, in eigenen Worten erklärt
-- Konzept 2
+Kannte bereits alles
 
 ## 🛠️ Wichtige Befehle / Tools
-```bash
-# Befehl   # was er macht
-```
+Es wurde keine Befehle oder Tools verwendet
 
 ## 🔍 Vorgehen (bei Challenge-Räumen)
-1. Aufklärung (z. B. Nmap-Scan)
-2. ...
-3. ...
+Erstmal habe ich mir alle Einzelteile angeschaut und überlegt, welche ich sicher schonmal aussortieren kann.
+Dann habe ich die Teile die brauche genommen und in den PC / Motherboard verbaut
 
 ## 💡 Was war schwierig / was nehme ich mit?
--
+Kannte alles bereits
