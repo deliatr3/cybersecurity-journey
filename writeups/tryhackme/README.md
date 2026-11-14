@@ -14,7 +14,7 @@ Vorlage: [_vorlage/README.md](_vorlage/README.md)
 | 03 | Careers in Cyber | Pre Security | Berufe | 12.11.2026 | [Write-up](./03_careers-in-cyber/) |
 | 04 | Search Skills | Pre Security | Recherche, OSINT | 13.11.2026 | [Write-up](./04_search-skills/) |
 | 05 | Mystery Chest | Pre Security | _✏️_ | _offen_ | [Write-up](./05_mystery-chest/) |
-| 06 | Linux Fundamentals Part 1 | Pre Security | Linux | _offen_ | [Write-up](./06_linux-fundamentals-part-1/) |
+| 06 | Linux Fundamentals Part 1 | Pre Security | Linux, Terminal | 14.11.2026 | [Write-up](./06_linux-fundamentals-part-1/) |
 
 ## ✍️ Regeln für meine Write-ups
 - **Keine Flags/Antworten posten**, sondern Lösungsweg und Gelerntes erklären.
