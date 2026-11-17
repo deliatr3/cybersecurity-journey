@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| **Link** | _✏️ Link zum Raum einfügen_ |
-| **Pfad / Modul** | Pre Security → _✏️ Modul_ |
-| **Schwierigkeit** | _✏️ Easy / Medium / Hard_ |
+| **Link** | https://tryhackme.com/room/linuxfundamentalspart2 |
+| **Pfad / Modul** | Pre Security → Linux Fundamentals Part 2 |
+| **Schwierigkeit** | Medium |
 | **Datum** | 17.11.2026 |
 | **Themen** | SSH, Argumente, Man Pages, Dateien verwalten, Linux-Ordner, Berechtigungen |
 
@@ -102,7 +102,13 @@ su -l benutzername    # wie ein „echter“ Login als dieser Benutzer
 ```
 
 ## 🔍 Vorgehen (Praxisteil)
-_✏️ Beschreib kurz, was du in den Aufgaben gemacht hast, z. B. wie du dich per SSH eingeloggt hast und welche Befehle du benutzt hast (ohne Flags zu verraten)._
+1. Introduction: Einführung ins Kapitel
+2. Start Your Machines: Lab Machine starten
+3. Accessing Linux Remotely: eine SSH Verbindung mir der Remote Linux Maschine herstellen
+4. Extending Commands: Arguments: In der Aufgabe musste ich mittels ls -a die versteckten Ordner ausgeben und dann mittels ls -lh sehen, dass der Output dieses Arguments viel detaillierter ist
+5. Managing Files on Linux: Hier musste ich Fragen zum Kopieren von Files beantworten
+6. Common Directories: hier musste ich Fragen zu Directory Paths beantworten
+7. Permissions: Users & Group: In der letzten Aufgabe musste ich su -1 und mich in einen anderen User anmelden. Danach musste ich als User2 auf eine Datei zugreifen auf der wir noch keinen Zugriff hatten und den Inhalt dieses Files auslesen
 
 ## 💡 Was war schwierig / was nehme ich mit?
-_✏️ Deine eigenen Gedanken hier, z. B. welcher Teil am schwersten zu verstehen war._
+Ich bin mir bis anhin nicht gewöhnt, mit Linux zu arbeiten und ich brauchte einen Moment um zu verstehen, welche Commands für was sind. Aber ich denke desto mehr ich mit diesen Commands arbeite umso geübter bin ich dann. Ausserdem habe ich das Gefühl, es gibt viele verschiedene Wege auf Linux um eine bestimmte Sache zu tun.
