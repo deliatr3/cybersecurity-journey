@@ -102,7 +102,7 @@ su -l benutzername    # wie ein „echter“ Login als dieser Benutzer
 ```
 
 ## 🔍 Vorgehen (Praxisteil)
-_✏️ Beschreib kurz, was du in den Aufgaben gemacht hast, z. B. per SSH eingeloggt, eine Datei mit `wget` heruntergeladen und mit `ls -a` die versteckte Datei gefunden (ohne Flags zu verraten)._
+_✏️ Beschreib kurz, was du in den Aufgaben gemacht hast, z. B. wie du dich per SSH eingeloggt hast und welche Befehle du benutzt hast (ohne Flags zu verraten)._
 
 ## 💡 Was war schwierig / was nehme ich mit?
 _✏️ Deine eigenen Gedanken hier, z. B. welcher Teil am schwersten zu verstehen war._
