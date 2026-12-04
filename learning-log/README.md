@@ -11,6 +11,7 @@ Neuester Eintrag immer oben. Neue Zeile einfach direkt unter die Kopfzeile der T
 
 | Datum | Was ich gemacht habe | Dauer | Abgelegt in |
 |---|---|---|---|
+| 2026-12-04 | TryHackMe „Linux Fundamentals Part 3“ (Pre Security) | | [Write-up](../writeups/tryhackme/08_linux-fundamentals-part-3/), [Linux](../wissen/linux.md) |
 | 2026-11-17 | TryHackMe „Linux Fundamentals Part 2“ (Pre Security) | | [Write-up](../writeups/tryhackme/07_linux-fundamentals-part-2/), [Linux](../wissen/linux.md) |
 | 2026-11-14 | TryHackMe „Linux Fundamentals Part 1“ (Pre Security) | | [Write-up](../writeups/tryhackme/06_linux-fundamentals-part-1/), [Linux](../wissen/linux.md) |
 | 2026-11-13 | TryHackMe „Search Skills“ (Pre Security) | | [Write-up](../writeups/tryhackme/04_search-skills/) |
